@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { memo } from 'react';
 import DeleteButton from 'modules/app/components/Button/DeleteButton';
