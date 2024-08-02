@@ -1,4 +1,3 @@
-# Development commit 0
 import datetime
 
 from django.utils.translation import gettext_lazy as _
