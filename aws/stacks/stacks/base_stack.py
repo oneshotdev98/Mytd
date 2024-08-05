@@ -1,4 +1,3 @@
-# Development commit 0
 import abc
 import jsii
 from aws_cdk import Stack

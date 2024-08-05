@@ -1,4 +1,3 @@
-# Development commit 0
 import os
 import requests
 from aws_cdk import (
