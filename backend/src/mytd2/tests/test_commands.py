@@ -1,4 +1,3 @@
-# Development commit 0
 from unittest import mock
 
 from cryptography.fernet import Fernet
