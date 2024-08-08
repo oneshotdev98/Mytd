@@ -1,3 +1,4 @@
+// Development commit 0
 //@flow
 import { applyMiddleware, compose, legacy_createStore as createStore } from 'redux';
 import { routerMiddleware } from 'connected-react-router';
