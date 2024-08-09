@@ -1,4 +1,3 @@
-# Development commit 0
 class ReportException(Exception):
     """Base exception for reporting errors"""
 
