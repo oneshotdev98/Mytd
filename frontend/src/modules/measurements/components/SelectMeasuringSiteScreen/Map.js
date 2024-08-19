@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useRef, useCallback, useState, useEffect, useMemo } from 'react';
 import { MapContainer as LeafletMap, TileLayer, Marker, useMapEvent } from 'react-leaflet';
