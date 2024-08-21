@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 # myTD2 Backend
 
 ###### Set up
