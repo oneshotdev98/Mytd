@@ -1,3 +1,4 @@
+# Development commit 0
 # -*- coding: utf-8 -*-
 """
 Django base settings for mytd2 project.
