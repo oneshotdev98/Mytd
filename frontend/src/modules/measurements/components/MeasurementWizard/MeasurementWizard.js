@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useCallback, useEffect, useState } from 'react';
 import { useDispatch } from 'react-redux';

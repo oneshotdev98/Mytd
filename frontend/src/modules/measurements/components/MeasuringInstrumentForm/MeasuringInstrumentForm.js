@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { Fragment } from 'react';
 import { unflatten } from 'flattenizer';
