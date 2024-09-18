@@ -1,3 +1,4 @@
+// Development commit 0
 //@flow
 import { getMapPropsFromBrowserLocation } from './util';
 const { describe, it, expect } = global;
