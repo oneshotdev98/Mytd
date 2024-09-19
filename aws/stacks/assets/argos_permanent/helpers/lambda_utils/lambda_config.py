@@ -1,4 +1,3 @@
-# Development commit 0
 import dataclasses
 import os
 
