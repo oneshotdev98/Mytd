@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import { latLngBounds } from 'leaflet';
 import type { MapProps, Coordinates, MapFilters } from 'modules/map/typedefs';
