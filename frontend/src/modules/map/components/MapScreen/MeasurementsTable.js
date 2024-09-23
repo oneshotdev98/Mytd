@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useEffect, useReducer } from 'react';
 import { Table } from 'semantic-ui-react';
