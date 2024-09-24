@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import appReducer, { initialState } from 'modules/app/reducers';
 import { changeLanguage } from 'modules/app/actionCreators';

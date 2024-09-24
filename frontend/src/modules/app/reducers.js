@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import languageConfig from 'i18n/languageConfig';
 import storageService from 'lib/storageService';

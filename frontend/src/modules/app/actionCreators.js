@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import * as actionTypes from 'modules/app/actionTypes';
 import type { ChangeLanguageAction } from 'modules/app/typedefs';

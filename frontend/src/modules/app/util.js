@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import isEmpty from 'lodash/isEmpty';
 import isArray from 'lodash/isArray';
