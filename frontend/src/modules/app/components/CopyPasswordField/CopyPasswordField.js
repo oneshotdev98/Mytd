@@ -1,4 +1,3 @@
-// Development commit 0
 import React from 'react';
 import { Button, Icon, Popup } from 'semantic-ui-react';
 
