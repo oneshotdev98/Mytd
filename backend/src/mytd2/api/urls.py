@@ -1,4 +1,3 @@
-# Development commit 0
 # -*- coding: utf-8 -*-
 """
 mytd2 URL Configuration for API endpoints

@@ -1,4 +1,3 @@
-# Development commit 0
 from celery import chain
 
 

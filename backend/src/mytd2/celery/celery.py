@@ -1,4 +1,3 @@
-# Development commit 0
 import os
 
 from celery import Celery
