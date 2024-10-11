@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useEffect, useState } from 'react';
 import {

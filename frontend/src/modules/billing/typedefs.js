@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 export type Invoice = {
   id: number,
