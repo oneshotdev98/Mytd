@@ -1,4 +1,3 @@
-# Development commit 0
 from rest_framework import serializers
 
 

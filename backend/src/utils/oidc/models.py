@@ -1,4 +1,3 @@
-# Development commit 0
 from django.core.exceptions import ValidationError
 from django.db import models
 from django.core.validators import URLValidator
