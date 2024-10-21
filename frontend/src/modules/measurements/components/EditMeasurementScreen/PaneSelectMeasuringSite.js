@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useCallback, useState } from 'react';
 import { T } from 'lib/lioness';

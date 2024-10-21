@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import { T } from 'lib/lioness';
 import cloneDeep from 'lodash/cloneDeep';
