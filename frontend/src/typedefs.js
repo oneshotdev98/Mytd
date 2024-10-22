@@ -1,3 +1,4 @@
+// Development commit 0
 //@flow
 import type { AppState, ChangeLanguageAction } from 'modules/app/typedefs';
 import type { MapConfig } from 'modules/map/typedefs';
