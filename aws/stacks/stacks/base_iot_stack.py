@@ -1,4 +1,3 @@
-# Development commit 0
 from aws_cdk import (
     aws_iam as iam,
     aws_iot as iot,

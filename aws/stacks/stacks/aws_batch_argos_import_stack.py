@@ -1,4 +1,3 @@
-# Development commit 0
 from aws_cdk import Annotations, Fn, RemovalPolicy
 from aws_cdk import aws_batch as batch
 from aws_cdk import aws_ec2 as ec2

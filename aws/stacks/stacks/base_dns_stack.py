@@ -1,4 +1,3 @@
-# Development commit 0
 from __future__ import annotations
 
 import boto3
