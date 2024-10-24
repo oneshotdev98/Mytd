@@ -1,4 +1,3 @@
-# Development commit 0
 # -*- coding: utf-8 -*-
 
 ORGANIZATION_MAX_DEFAULT_NUMBER_OF_ACTIVE_ACCOUNTS = 3
