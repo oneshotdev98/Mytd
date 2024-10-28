@@ -1,3 +1,4 @@
+// Development commit 0
 //@flow
 import Cookies from 'universal-cookie';
 import type { IStorageService } from 'typedefs';

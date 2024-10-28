@@ -1,3 +1,4 @@
+// Development commit 0
 export const readImageResponse = (response) => {
   return response.blob().then(
     (blob) =>
