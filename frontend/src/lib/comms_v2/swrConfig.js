@@ -1,4 +1,3 @@
-// Development commit 0
 // @flow
 import { apiCaller } from './apiCaller';
 import { swrLogoutOnInvalidTokenErrorHandler } from 'modules/auth/workflow';

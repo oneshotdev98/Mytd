@@ -1,4 +1,3 @@
-// Development commit 0
 /* @flow */
 import type { CrudAction, ID } from './typeDefs';
 import type { Method } from './actionTypes';

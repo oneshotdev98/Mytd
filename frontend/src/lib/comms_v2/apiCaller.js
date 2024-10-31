@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import { apiClient } from '../../store';
 import type { CrudAction } from './typeDefs';
