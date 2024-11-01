@@ -1,3 +1,2 @@
-<!-- Development commit 0 -->
 User-agent: *
 Disallow: /
