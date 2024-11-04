@@ -1,4 +1,3 @@
-# Development commit 0
 from django.conf import settings
 from appconf import AppConf
 
