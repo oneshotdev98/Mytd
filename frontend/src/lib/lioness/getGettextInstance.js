@@ -1,3 +1,4 @@
+// Development commit 0
 import Gettext from 'node-gettext';
 
 // Returns an instance of node-gettext, populate with the
