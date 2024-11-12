@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import padStart from 'lodash/padStart';
 import flatten from 'lodash/flatten';
