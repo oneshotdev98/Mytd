@@ -1,4 +1,3 @@
-// Development commit 0
 import type { Direction, Point } from 'modules/measurements/typedefs';
 import _ from 'lodash';
 import type { FlowStatus } from 'flow-coverage-report/src/lib/flow';
