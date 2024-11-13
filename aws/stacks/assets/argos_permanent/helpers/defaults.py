@@ -1,3 +1,4 @@
+# Development commit 0
 DEFAULT_STACK_NAME = "ArgosPermanentStack"
 
 DEFAULT_KINESIS_INPUT_STREAM_NAME = "ArgosPermanentRawMessages"
