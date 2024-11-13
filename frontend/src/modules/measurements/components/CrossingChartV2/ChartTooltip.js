@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { useMemo } from 'react';
 import type { Point } from 'modules/measurements/typedefs';

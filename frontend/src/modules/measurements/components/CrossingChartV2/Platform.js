@@ -1,4 +1,3 @@
-// Development commit 0
 import { useTranslators } from 'lib/lioness';
 import type {
   ChartPlatformData,
