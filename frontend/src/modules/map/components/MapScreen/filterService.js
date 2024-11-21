@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import { useRef } from 'react';
 import omit from 'lodash/omit';

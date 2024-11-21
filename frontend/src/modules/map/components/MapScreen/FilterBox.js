@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { memo, useState, useCallback, Fragment } from 'react';
 import { Container, Dropdown, Segment } from 'semantic-ui-react';

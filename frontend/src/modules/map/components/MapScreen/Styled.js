@@ -1,4 +1,3 @@
-// Development commit 0
 import styled from 'styled-components';
 
 export const MainContainer = styled.div`

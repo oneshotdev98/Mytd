@@ -1,4 +1,3 @@
-// Development commit 0
 import React from 'react';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import { PaginationState } from 'modules/measurements/typedefs';
