@@ -1,4 +1,3 @@
-// Development commit 0
 var opts = {
   funcArgumentsMap: {
     tc: ['msgid', null],

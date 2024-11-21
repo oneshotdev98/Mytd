@@ -1,4 +1,3 @@
-// Development commit 0
 const react = require('eslint-plugin-react');
 const flowtype = require('eslint-plugin-flowtype');
 const jsxa11y = require('eslint-plugin-jsx-a11y');
