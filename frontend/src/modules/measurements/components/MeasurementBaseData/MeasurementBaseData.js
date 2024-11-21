@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React from 'react';
 import { useTranslators } from 'lib/lioness';
