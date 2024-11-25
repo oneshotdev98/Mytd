@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { PureComponent } from 'react';
 import get from 'lodash/get';

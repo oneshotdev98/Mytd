@@ -1,4 +1,3 @@
-// Development commit 0
 //@flow
 import React, { memo, useState, useCallback, useEffect } from 'react';
 import { unflatten } from 'flattenizer';
